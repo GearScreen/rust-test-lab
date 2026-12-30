@@ -1,6 +1,6 @@
 [package]
 author = ["BarbasDev"]
-name = "rust-test-lab"
+name = "rust_test_lab"
 version = "0.1.0"
 edition = "2024"
 
@@ -11,3 +11,4 @@ rand = "0.10.3"
 ferris-says = "0.3.1"
 spreadsheet-ods = "1.0.4"
 icu_locale_core = "2.3.0"
+iceoryx2 = "0.11.0"

@@ -12,6 +12,13 @@ impl Rectangle {
     }
 }
 
+pub enum TestEnum {
+    Test1,
+    Test2,
+    Test3 {test: u32},
+    Test4 {test: String},
+}
+
 pub fn add(left: u64, right: u64) -> u64 {
     left + right
 }

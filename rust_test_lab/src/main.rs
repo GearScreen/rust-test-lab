@@ -3,8 +3,7 @@ mod mtr_calc;
 mod multithread;
 mod spread_sheets;
 mod tests;
-mod dyng_data;
-mod dyng_sheets;
+mod rust_ipc;
 
 use std::{cmp::Ordering, io, time::Instant};
 
@@ -15,9 +14,7 @@ use ferris_says::say;
 use std::io::{BufWriter, stdout};
 
 fn main() {
-    dyng_sheets::create_names_workbook();
-    dyng_sheets::create_factions_workbook();
-    dyng_sheets::create_attributes_workbook();
+    let _ = rust_ipc::run_icp_server_req();
 
     // spread_sheets::create_spread_sheet_test();
 

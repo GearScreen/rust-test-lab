@@ -17,9 +17,10 @@ pub fn test_thread() {
         thread::sleep(Duration::from_millis(1));
     }
 
-    handle.join().unwrap();
+    handle.join().unwrap(); // wait for thread to finish
 }
 
+/// Send data from the main thread to the spawned thread
 pub fn data_from_main_to_spawned() {
     let v = vec![1, 2, 3];
 
