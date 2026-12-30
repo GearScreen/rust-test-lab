@@ -1,6 +1,7 @@
 use core::time::Duration;
 use std::error::Error;
 use iceoryx2::prelude::*;
+use rust_test_lab::TestEnum;
 
 // IPC Server
 
@@ -12,7 +13,7 @@ pub fn run_icp_server_req() -> Result<(), Box<dyn Error>> {
 
     let service = node
         .service_builder(&"My/Funk/ServiceName".try_into()?)
-        .request_response::<u64, u64>()
+        .request_response::<TestEnum, TestEnum>()
         .open_or_create()?;
 
     let server = service.server_builder().create()?;
@@ -24,7 +25,8 @@ pub fn run_icp_server_req() -> Result<(), Box<dyn Error>> {
             // use zero copy API, send out some responses to demonstrate the streaming API
             for n in 0..4 {
                 let response = active_request.loan_uninit()?;
-                let response = response.write_payload(n as _);
+                let t = TestEnum::Test1;
+                let response = response.write_payload(t);
                 println!("  send response: {:?}", *response);
                 response.send()?;
             }

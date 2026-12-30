@@ -2196,18 +2196,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "rust-test-lab"
-version = "0.1.0"
-dependencies = [
- "ferris-says",
- "iceoryx2",
- "icu_locale_core",
- "rand 0.10.3",
- "spreadsheet-ods",
- "trpl",
-]
-
-[[package]]
 name = "rust_decimal"
 version = "1.42.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2232,6 +2220,18 @@ checksum = "74a5a6f027e892c7a035c6fddb50435a1fbf5a734ffc0c2a9fed4d0221440519"
 dependencies = [
  "quote",
  "syn 2.0.117",
+]
+
+[[package]]
+name = "rust_test_lab"
+version = "0.1.0"
+dependencies = [
+ "ferris-says",
+ "iceoryx2",
+ "icu_locale_core",
+ "rand 0.10.3",
+ "spreadsheet-ods",
+ "trpl",
 ]
 
 [[package]]
